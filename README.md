@@ -18,6 +18,6 @@ This section documents the learning resources I used while studying Python and p
 
 ## Practice Resources
 
-- **Practice link:** `[Python_for_AI_course_handbook](https://www.youtube.com/redirect?event=comments&redir_token=QUlxb01IYmxwYWJab0NaQ3p3MmdWVldhVkFSNXxBQnJ0NjluZ3lrV3p1dDgxZDY0ZjkxRzFPdUdzRTNHX0E4UkM3ZVc0UEt6X0tGRkFka2VnaFAwaUFKcktCQjZVR3Z0cngyUW9YYldMVVpURGlrUnJaa1RkQVlnaXpXRmgtMlFw&q=https%3A%2F%2Fgo.datalumina.com%2Fpython)`
+- **Practice link:** [Python_for_AI_course_handbook](https://www.youtube.com/redirect?event=comments&redir_token=QUlxb01IYmxwYWJab0NaQ3p3MmdWVldhVkFSNXxBQnJ0NjluZ3lrV3p1dDgxZDY0ZjkxRzFPdUdzRTNHX0E4UkM3ZVc0UEt6X0tGRkFka2VnaFAwaUFKcktCQjZVR3Z0cngyUW9YYldMVVpURGlrUnJaa1RkQVlnaXpXRmgtMlFw&q=https%3A%2F%2Fgo.datalumina.com%2Fpython)
 - **What I practiced:** Hands-on exercises and coding practice related to the topics covered in this repository.
 
