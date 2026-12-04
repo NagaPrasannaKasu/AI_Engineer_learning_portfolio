@@ -1,10 +1,5 @@
 # Python for AI Engineering-Learning Portfolio
 
-## Topics
-
-### 01 Python for AI
-- [Python for AI](<Python_for_AI_notes/README.md>)
-
 
 # Learning References & Practice Resources
 
